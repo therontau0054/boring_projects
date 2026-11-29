@@ -361,6 +361,48 @@ TODO:
 
 
 
+
+## Update on 2026-11-29
+
+### World Model
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-11-25|2026-11-25|Magnons in solids with correlated atomic and nanoscale disorder|Alex Moorhouse|[2611.34926v1](https://arxiv.org/pdf/2611.34926v1)|
+|2026-11-25|2026-11-25|One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics|Shuaijun Liu|[2611.34925v1](https://arxiv.org/pdf/2611.34925v1)|
+|2026-11-25|2026-11-25|Mixture-of-Loops Transformer|Lianghui Zhu|[2611.34923v1](https://arxiv.org/pdf/2611.34923v1)|
+|2026-11-25|2026-11-25|Enhancing Maritime Domain Awareness using Latent Space Representations|Rikard Vinge|[2611.34899v1](https://arxiv.org/pdf/2611.34899v1)|
+|2026-11-25|2026-11-25|Schrödinger's Legacy: The Wave Function and Quantum Reality|Davide Romano|[2611.34895v1](https://arxiv.org/pdf/2611.34895v1)|
+|2026-11-25|2026-11-25|Interpretable and Accurate Hybrid Decision Trees with Selective Case-Based Splits|Cristiano Landi|[2611.34887v1](https://arxiv.org/pdf/2611.34887v1)|
+
+### Generation
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-11-25|2026-11-25|Knowledge-Base Gradient Descent: Self-Structuring Learning through Question Answering|Masahiro Kato|[2611.34841v1](https://arxiv.org/pdf/2611.34841v1)|
+|2026-11-25|2026-11-25|Gradient TD($λ$) for Non-Linear Function Approximation|Sujeet Lahane|[2611.34826v1](https://arxiv.org/pdf/2611.34826v1)|
+|2026-11-25|2026-11-25|Routeability Before Routing: Routeability Audit Protocol (RAP) and RouteabilityBench for Audited LLM Model Selection|Yihang Lu|[2611.34825v1](https://arxiv.org/pdf/2611.34825v1)|
+|2026-11-25|2026-11-25|Barron Smoothness for Layers in Deep Neural Networks|G. Welper|[2611.34805v1](https://arxiv.org/pdf/2611.34805v1)|
+|2026-11-25|2026-11-25|Guidance as Variance Matching|Ali Backour|[2611.34801v1](https://arxiv.org/pdf/2611.34801v1)|
+|2026-11-25|2026-11-25|PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank|Bich Ngoc Doan|[2611.34785v1](https://arxiv.org/pdf/2611.34785v1)|
+
+### VLA
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-11-24|2026-11-24|Best-of-$N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models|Vanshaj Khattar|[2611.33398v1](https://arxiv.org/pdf/2611.33398v1)|
+|2026-11-24|2026-11-24|RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints|Qineng Wang|[2611.33390v1](https://arxiv.org/pdf/2611.33390v1)|
+|2026-11-23|2026-11-23|Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action|Seongchan Kim|[2611.31240v1](https://arxiv.org/pdf/2611.31240v1)|
+|2026-11-23|2026-11-23|NoveltyGate: Novelty, Not Error, Decides Which VLA Prefix Tokens to Compute Exactly|Lemeng Qi|[2611.31099v1](https://arxiv.org/pdf/2611.31099v1)|
+|2026-11-23|2026-11-23|Boltz-Flow: Generating High-Quality Robot Action from Boltzmann Machine|Hengzhi Jiang|[2611.31038v1](https://arxiv.org/pdf/2611.31038v1)|
+|2026-11-23|2026-11-23|World Models as Native Latent Action Models|Qinyue Li|[2611.30898v1](https://arxiv.org/pdf/2611.30898v1)|
+
+### Agent
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-11-25|2026-11-25|TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination|Jinkun Zhao|[2611.34762v1](https://arxiv.org/pdf/2611.34762v1)|
+|2026-11-25|2026-11-25|Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Distillation for Long-Horizon Agents|Haowen Hou|[2611.34756v1](https://arxiv.org/pdf/2611.34756v1)|
+|2026-11-25|2026-11-25|Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning|Jiacheng Zhang|[2611.34703v1](https://arxiv.org/pdf/2611.34703v1)|
+|2026-11-25|2026-11-25|RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution|Chenzhi Liu|[2611.34675v1](https://arxiv.org/pdf/2611.34675v1)|
+|2026-11-25|2026-11-25|DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering|Ruixiang Wang|[2611.34671v1](https://arxiv.org/pdf/2611.34671v1)|
+|2026-11-25|2026-11-25|Do We Still Need Reinforcement Learning When We Can Read the World Model?|Mingchao Zhang|[2611.34656v1](https://arxiv.org/pdf/2611.34656v1)|
 ## Update on 2026-11-27
 
 ### World Model
