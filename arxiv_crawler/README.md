@@ -362,6 +362,18 @@ TODO:
 
 
 
+
+## Update on 2026-12-04
+
+### Agent
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-03|2026-12-03|Agentic Geometric Perception|Seokju Cho|[2612.06322v1](https://arxiv.org/pdf/2612.06322v1)|
+|2026-12-03|2026-12-03|FireAnt: Efficient on-device agentic phone control|Amir Jalalirad|[2612.06285v1](https://arxiv.org/pdf/2612.06285v1)|
+|2026-12-03|2026-12-03|Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests|Zainb Maged Arafa Zahran|[2612.06172v1](https://arxiv.org/pdf/2612.06172v1)|
+|2026-12-03|2026-12-03|Waiting for Gödel: Do Self-Improving Agents Improve at Improving?|Anja Surina|[2612.06167v1](https://arxiv.org/pdf/2612.06167v1)|
+|2026-12-03|2026-12-03|USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education|Nathan Elger|[2612.06141v1](https://arxiv.org/pdf/2612.06141v1)|
+|2026-12-03|2026-12-03|Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents|Frederic Lemieux|[2612.06139v1](https://arxiv.org/pdf/2612.06139v1)|
 ## Update on 2026-11-29
 
 ### World Model
