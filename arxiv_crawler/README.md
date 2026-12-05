@@ -363,6 +363,48 @@ TODO:
 
 
 
+
+## Update on 2026-12-05
+
+### World Model
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-03|2026-12-03|EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture|Wataru Ikeda|[2612.06320v1](https://arxiv.org/pdf/2612.06320v1)|
+|2026-12-03|2026-12-03|Learning to Learn Experiential Knowledge|Tong Chen|[2612.06319v1](https://arxiv.org/pdf/2612.06319v1)|
+|2026-12-03|2026-12-03|LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration|Mian-Heng Shan|[2612.06318v1](https://arxiv.org/pdf/2612.06318v1)|
+|2026-12-03|2026-12-03|Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours|Jerry Xiong|[2612.06312v1](https://arxiv.org/pdf/2612.06312v1)|
+|2026-12-03|2026-12-03|Sphere Encoders for One-Step Text-to-Image Generation|Ruchit Rawal|[2612.06311v1](https://arxiv.org/pdf/2612.06311v1)|
+|2026-12-03|2026-12-03|Introspective Features for Failure Prediction in Vision-Language-Action Models|Ziyao Shangguan|[2612.06308v1](https://arxiv.org/pdf/2612.06308v1)|
+
+### Generation
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-03|2026-12-03|Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information|Ryo Sakai|[2612.06305v1](https://arxiv.org/pdf/2612.06305v1)|
+|2026-12-03|2026-12-03|Self-Reinforcing Creativity in Diffusion Generative Models|Maya Vishnevsky|[2612.06302v1](https://arxiv.org/pdf/2612.06302v1)|
+|2026-12-03|2026-12-03|DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator|Jinbin Bai|[2612.06298v1](https://arxiv.org/pdf/2612.06298v1)|
+|2026-12-03|2026-12-03|RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos|Mingfei Chen|[2612.06297v1](https://arxiv.org/pdf/2612.06297v1)|
+|2026-12-03|2026-12-03|Language to Co-Design (L2D): Towards Self Evolving Robots|Kehlani Fay|[2612.06259v1](https://arxiv.org/pdf/2612.06259v1)|
+|2026-12-03|2026-12-03|Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs|Mohit Singh Chauhan|[2612.06243v1](https://arxiv.org/pdf/2612.06243v1)|
+
+### VLA
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-03|2026-12-03|S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models|Jiahang Bai|[2612.06133v1](https://arxiv.org/pdf/2612.06133v1)|
+|2026-12-03|2026-12-03|Learning Task Completion: Unified Training for VLA and Egocentric Video|Binjie Zhang|[2612.05789v1](https://arxiv.org/pdf/2612.05789v1)|
+|2026-12-03|2026-12-03|Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models|Simon Sukup|[2612.05733v1](https://arxiv.org/pdf/2612.05733v1)|
+|2026-12-03|2026-12-03|What Transfers to Action: Linking VLM Capabilities to VLA Performance|Pengyu Yan|[2612.05699v1](https://arxiv.org/pdf/2612.05699v1)|
+|2026-12-03|2026-12-03|Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors|Gangyang Li|[2612.05666v1](https://arxiv.org/pdf/2612.05666v1)|
+|2026-12-03|2026-12-03|When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT|Aniello Raffaele Patrone|[2612.05650v1](https://arxiv.org/pdf/2612.05650v1)|
+
+### Agent
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-03|2026-12-03|Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents|Tiancheng Zhu|[2612.06137v1](https://arxiv.org/pdf/2612.06137v1)|
+|2026-12-03|2026-12-03|StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery|Jingyang Lu|[2612.06134v1](https://arxiv.org/pdf/2612.06134v1)|
+|2026-12-03|2026-12-03|Drift Monitor: Calling a Smarter Model Only When a Cheaper Agent Drifts|William Bird|[2612.06122v1](https://arxiv.org/pdf/2612.06122v1)|
+|2026-12-03|2026-12-03|HealthOpsBench: Administrative Work in Outpatient Neurology|Umang Malik|[2612.06078v1](https://arxiv.org/pdf/2612.06078v1)|
+|2026-12-03|2026-12-03|A Two-Stage LLM-Driven Generalized Framework for Joint Order-Rack Optimization in RMFS|Hao Chen|[2612.06025v1](https://arxiv.org/pdf/2612.06025v1)|
+|2026-12-03|2026-12-03|CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows|Jiale Liu|[2612.06015v1](https://arxiv.org/pdf/2612.06015v1)|
 ## Update on 2026-12-04
 
 ### Agent
