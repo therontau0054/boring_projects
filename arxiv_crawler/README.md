@@ -364,6 +364,48 @@ TODO:
 
 
 
+
+## Update on 2026-12-08
+
+### World Model
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-04|2026-12-04|StereoViT: Stereo Vision Transformer for Robust Robot Manipulation|Dingxi Zhang|[2612.07985v1](https://arxiv.org/pdf/2612.07985v1)|
+|2026-12-04|2026-12-04|Predicting Final Model Behavior with Function Coordinates is Feasible|George Stoica|[2612.07984v1](https://arxiv.org/pdf/2612.07984v1)|
+|2026-12-04|2026-12-04|AOPSI: Assisted On-Policy Self-Improvement for World Action Models|Jaden Park|[2612.07980v1](https://arxiv.org/pdf/2612.07980v1)|
+|2026-12-04|2026-12-04|Re-Aim: Correcting Trajectory Drift in Frozen Video World Models|Alican Karaomer|[2612.07976v1](https://arxiv.org/pdf/2612.07976v1)|
+|2026-12-04|2026-12-04|What Dating Apps Show About Us: A Sociotechnical Measurement Study of Security and Privacy Weaknesses in Android Dating Applications|Ayush Daga|[2612.07974v1](https://arxiv.org/pdf/2612.07974v1)|
+|2026-12-04|2026-12-04|A Simple World Action Model|Haodong Li|[2612.07966v1](https://arxiv.org/pdf/2612.07966v1)|
+
+### Generation
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-04|2026-12-04|Manifold-Weighted Neural Networks|Junyu Ren|[2612.07950v1](https://arxiv.org/pdf/2612.07950v1)|
+|2026-12-04|2026-12-04|PANAME: An Open-Source Library for Evaluating the Privacy of AI Models|Raphaël Couronné|[2612.07943v1](https://arxiv.org/pdf/2612.07943v1)|
+|2026-12-04|2026-12-04|Denoising Predictive Coding: End-to-End Generative World Models|Dongwon Kim|[2612.07941v1](https://arxiv.org/pdf/2612.07941v1)|
+|2026-12-04|2026-12-04|BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment|Jinrui Fang|[2612.07929v1](https://arxiv.org/pdf/2612.07929v1)|
+|2026-12-04|2026-12-04|UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization|Xinyu Guo|[2612.07926v1](https://arxiv.org/pdf/2612.07926v1)|
+|2026-12-04|2026-12-04|Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality|Amartya Hatua|[2612.07921v1](https://arxiv.org/pdf/2612.07921v1)|
+
+### VLA
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-04|2026-12-04|LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation|Bo Zhan|[2612.07734v1](https://arxiv.org/pdf/2612.07734v1)|
+|2026-12-04|2026-12-04|From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies|Linghan Chen|[2612.07000v1](https://arxiv.org/pdf/2612.07000v1)|
+|2026-12-04|2026-12-04|GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models|Zhuolun Zhong|[2612.06802v1](https://arxiv.org/pdf/2612.06802v1)|
+|2026-12-03|2026-12-03|When Action History Overrides Vision: Understanding and Mitigating Late-Layer Copying in Multimodal Game Agents|Zhecheng Hu|[2612.05412v1](https://arxiv.org/pdf/2612.05412v1)|
+|2026-12-03|2026-12-03|Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies|Jianheng Hu|[2612.05317v1](https://arxiv.org/pdf/2612.05317v1)|
+|2026-12-03|2026-12-03|PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision|Taiga Ohbe|[2612.05027v1](https://arxiv.org/pdf/2612.05027v1)|
+
+### Agent
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-04|2026-12-04|AI Agents Can Self-Govern|Davide Paglieri|[2612.07908v1](https://arxiv.org/pdf/2612.07908v1)|
+|2026-12-04|2026-12-04|No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents|Yi-Chia Chen|[2612.07885v1](https://arxiv.org/pdf/2612.07885v1)|
+|2026-12-04|2026-12-04|Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents|Faouzi El Yagoubi|[2612.07857v1](https://arxiv.org/pdf/2612.07857v1)|
+|2026-12-04|2026-12-04|A Successor-Measure-Based Framework for Unsupervised RL|Siddhant Agarwal|[2612.07822v1](https://arxiv.org/pdf/2612.07822v1)|
+|2026-12-04|2026-12-04|Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks|Xiangyi Li|[2612.07814v1](https://arxiv.org/pdf/2612.07814v1)|
+|2026-12-04|2026-12-04|Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers|Felix Härer|[2612.07806v1](https://arxiv.org/pdf/2612.07806v1)|
 ## Update on 2026-12-05
 
 ### World Model
