@@ -365,6 +365,38 @@ TODO:
 
 
 
+
+## Update on 2026-12-10
+
+### Generation
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-09|2026-12-09|TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands|Jingliang Li|[2612.14276v1](https://arxiv.org/pdf/2612.14276v1)|
+|2026-12-09|2026-12-09|Autoencoders with Learnable Activation Achieve Optimal Reconstruction on Nonlinear Manifolds|Hyunjong Lee|[2612.14268v1](https://arxiv.org/pdf/2612.14268v1)|
+|2026-12-09|2026-12-09|Revolta: A Multi-ISA Framework for Verifying Machine Learning Kernels|Francois Costa|[2612.14258v1](https://arxiv.org/pdf/2612.14258v1)|
+|2026-12-09|2026-12-09|QUASAR: Query-Adaptive Sparse Attention with Recovery for Video Generation|Jingru Li|[2612.14231v1](https://arxiv.org/pdf/2612.14231v1)|
+|2026-12-09|2026-12-09|TIPBO: TabPFN-Informed Priors for High-Dimensional Bayesian Optimization|Ruinan Wang|[2612.14220v1](https://arxiv.org/pdf/2612.14220v1)|
+|2026-12-09|2026-12-09|TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed|Yiying Zhang|[2612.14219v1](https://arxiv.org/pdf/2612.14219v1)|
+
+### VLA
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-08|2026-12-08|CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs|Zijian Zhang|[2612.13899v1](https://arxiv.org/pdf/2612.13899v1)|
+|2026-12-08|2026-12-08|Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models|Sweta Jena|[2612.13645v1](https://arxiv.org/pdf/2612.13645v1)|
+|2026-12-08|2026-12-08|Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations|Weijie Zhou|[2612.13810v1](https://arxiv.org/pdf/2612.13810v1)|
+|2026-12-08|2026-12-08|PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding|Guoyang Xia|[2612.13404v1](https://arxiv.org/pdf/2612.13404v1)|
+|2026-12-08|2026-12-08|ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models|Changhao Ju|[2612.13170v1](https://arxiv.org/pdf/2612.13170v1)|
+|2026-12-08|2026-12-08|Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews|Junn Jeh Tee|[2612.12911v1](https://arxiv.org/pdf/2612.12911v1)|
+
+### Agent
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-09|2026-12-09|ATLAS: Agentic Template-Centric Log Search for Interactive Root Cause Analysis|Sayantan Pal|[2612.14245v1](https://arxiv.org/pdf/2612.14245v1)|
+|2026-12-09|2026-12-09|Agent Capability as a Resource: Feasibility-Oriented Neural Auction for Capability-aware Task Allocation in the Internet of Agents|Yongju Tong|[2612.14229v1](https://arxiv.org/pdf/2612.14229v1)|
+|2026-12-09|2026-12-09|Metamorphic and Reference-Free Evaluation of a Hybrid LLM Causal Discovery Pipeline on Alzheimer's Cohorts|Vaishnavi Jadhav|[2612.14201v1](https://arxiv.org/pdf/2612.14201v1)|
+|2026-12-09|2026-12-09|The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)|Aichun Huang|[2612.14107v1](https://arxiv.org/pdf/2612.14107v1)|
+|2026-12-08|2026-12-08|CMA-MAPPO: Integrating Covariance Matrix Adaptation Evolution Strategy with Multi-Agent Proximal Policy Optimization for enhanced exploration in sparse-reward environments|Amir Hossein Khatami|[2612.14101v1](https://arxiv.org/pdf/2612.14101v1)|
+|2026-12-08|2026-12-08|Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies|Chandan Rajah|[2612.14093v1](https://arxiv.org/pdf/2612.14093v1)|
 ## Update on 2026-12-08
 
 ### World Model
