@@ -366,6 +366,48 @@ TODO:
 
 
 
+
+## Update on 2026-12-12
+
+### World Model
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-10|2026-12-10|MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search|Kartik Narayan|[2612.17347v1](https://arxiv.org/pdf/2612.17347v1)|
+|2026-12-10|2026-12-10|SoPhy: Physically Plausible Video Generation via Self-Distillation|Md Haider Zama|[2612.17344v1](https://arxiv.org/pdf/2612.17344v1)|
+|2026-12-10|2026-12-10|MAGE: Metric Agentic Geometry Estimation using Accidental Rulers|Guangzhao He|[2612.17342v1](https://arxiv.org/pdf/2612.17342v1)|
+|2026-12-10|2026-12-10|Learning Electron Densities for Quantum-Informed Modeling of Biological Systems|Alejandro J. Garza|[2612.17340v1](https://arxiv.org/pdf/2612.17340v1)|
+|2026-12-10|2026-12-10|Agentic Video Motion Editing with Point Tracks|Cheng-De Fan|[2612.17336v1](https://arxiv.org/pdf/2612.17336v1)|
+|2026-12-10|2026-12-10|Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?|Jiacheng Zhu|[2612.17333v1](https://arxiv.org/pdf/2612.17333v1)|
+
+### Generation
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-10|2026-12-10|Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse|Yulun Zhang|[2612.17322v1](https://arxiv.org/pdf/2612.17322v1)|
+|2026-12-10|2026-12-10|On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models|Tommaso Green|[2612.17319v1](https://arxiv.org/pdf/2612.17319v1)|
+|2026-12-10|2026-12-10|Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators|Qianqi Yan|[2612.17285v1](https://arxiv.org/pdf/2612.17285v1)|
+|2026-12-10|2026-12-10|DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection|Qianqi Yan|[2612.17277v1](https://arxiv.org/pdf/2612.17277v1)|
+|2026-12-10|2026-12-10|PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training|Artavazd Maranjyan|[2612.17260v1](https://arxiv.org/pdf/2612.17260v1)|
+|2026-12-10|2026-12-10|Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth|Tatiana Bielakova|[2612.17256v1](https://arxiv.org/pdf/2612.17256v1)|
+
+### VLA
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-10|2026-12-10|Real-Time VLAs with World Model Foresight|Kangye Ji|[2612.17132v1](https://arxiv.org/pdf/2612.17132v1)|
+|2026-12-10|2026-12-10|DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models|Diyuan Hou|[2612.17024v1](https://arxiv.org/pdf/2612.17024v1)|
+|2026-12-10|2026-12-10|REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation|Wolin Liang|[2612.16579v1](https://arxiv.org/pdf/2612.16579v1)|
+|2026-12-10|2026-12-10|Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control|Yeonseok Lee|[2612.16461v1](https://arxiv.org/pdf/2612.16461v1)|
+|2026-12-10|2026-12-10|GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models|Haijier Chen|[2612.16438v1](https://arxiv.org/pdf/2612.16438v1)|
+|2026-12-10|2026-12-10|SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery|Boxiang Wang|[2612.16278v1](https://arxiv.org/pdf/2612.16278v1)|
+
+### Agent
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-10|2026-12-10|PhysHow: Grounding Procedural Knowledge into Physical Experience|Jieneng Chen|[2612.17324v1](https://arxiv.org/pdf/2612.17324v1)|
+|2026-12-10|2026-12-10|Intervened partial replay for multi-turn agent trajectory repair|Hanav Modasiya|[2612.17271v1](https://arxiv.org/pdf/2612.17271v1)|
+|2026-12-10|2026-12-10|FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning|Yi-Chia Chen|[2612.17241v1](https://arxiv.org/pdf/2612.17241v1)|
+|2026-12-10|2026-12-10|Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents|Akshat Pandey|[2612.17231v1](https://arxiv.org/pdf/2612.17231v1)|
+|2026-12-10|2026-12-10|AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems|Yueli He|[2612.17228v1](https://arxiv.org/pdf/2612.17228v1)|
+|2026-12-10|2026-12-10|The Vase Test: When Honest Work Fails the Check in Robot-Use Agents|Fred Defokue|[2612.17223v1](https://arxiv.org/pdf/2612.17223v1)|
 ## Update on 2026-12-10
 
 ### Generation
