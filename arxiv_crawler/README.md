@@ -367,6 +367,48 @@ TODO:
 
 
 
+
+## Update on 2026-12-14
+
+### World Model
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-11|2026-12-11|Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals|Stefan Pasch|[2612.18514v1](https://arxiv.org/pdf/2612.18514v1)|
+|2026-12-11|2026-12-11|Stroke-JEPA: Sketching the World One Stroke at a Time|Chaitat Utintu|[2612.18513v1](https://arxiv.org/pdf/2612.18513v1)|
+|2026-12-11|2026-12-11|Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations|Chen Yang|[2612.18506v1](https://arxiv.org/pdf/2612.18506v1)|
+|2026-12-11|2026-12-11|SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients|Haitong He|[2612.18505v1](https://arxiv.org/pdf/2612.18505v1)|
+|2026-12-11|2026-12-11|OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics|Yixiong Chen|[2612.18501v1](https://arxiv.org/pdf/2612.18501v1)|
+|2026-12-11|2026-12-11|EO-DINO: Self-Distillation with No Labels for Earth Observation|Gajesh Ladhar|[2612.18500v1](https://arxiv.org/pdf/2612.18500v1)|
+
+### Generation
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-11|2026-12-11|Last-Iterate Central Limit Theorems for Stochastic Extragradient with Variable Stepsize Scaling in Bilinear Saddle-Point Optimization|Xiangjun Zhuang|[2612.18494v1](https://arxiv.org/pdf/2612.18494v1)|
+|2026-12-11|2026-12-11|Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses|Bowen Wang|[2612.18491v1](https://arxiv.org/pdf/2612.18491v1)|
+|2026-12-11|2026-12-11|AI for the Energy System - Review of a joint Workshop by IEA Wind Tasks 51 and 63|Giebel Gregor|[2612.18456v1](https://arxiv.org/pdf/2612.18456v1)|
+|2026-12-11|2026-12-11|Config2Weights: Generating LLM Initializations from Architecture Configurations|Bedionita Soro|[2612.18451v1](https://arxiv.org/pdf/2612.18451v1)|
+|2026-12-11|2026-12-11|ReachabilityBench: Diagnosing LLMs on Controlled Method-Reachability Tasks|Nolan Bizon|[2612.18450v1](https://arxiv.org/pdf/2612.18450v1)|
+|2026-12-11|2026-12-11|Fast Inference, Better Generalization: Region-Aware Supervision for World Action Models|Xiaoyang Liu|[2612.18449v1](https://arxiv.org/pdf/2612.18449v1)|
+
+### VLA
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-11|2026-12-11|Beyond Task Success in Language-Conditioned Robotics|Margareta A. Kulcsar|[2612.18169v1](https://arxiv.org/pdf/2612.18169v1)|
+|2026-12-10|2026-12-10|Visual State-Attention Stagnation for Detecting and Escaping VLA Failures|Hyeonbeom Choi|[2612.16143v1](https://arxiv.org/pdf/2612.16143v1)|
+|2026-12-10|2026-12-10|Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models|Sohyun An|[2612.15996v1](https://arxiv.org/pdf/2612.15996v1)|
+|2026-12-09|2026-12-09|Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models|Fei Wang|[2612.15873v1](https://arxiv.org/pdf/2612.15873v1)|
+|2026-12-09|2026-12-09|GeoAuto: Output-Level Geometry Supervision for Driving VLAs|Feng Qiao|[2612.15210v1](https://arxiv.org/pdf/2612.15210v1)|
+|2026-12-09|2026-12-09|RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs|Sungwoong Kim|[2612.14646v1](https://arxiv.org/pdf/2612.14646v1)|
+
+### Agent
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-11|2026-12-11|HistoGym: Benchmarking Whole-Slide Navigation Agents Against Pathologists under an Observation Budget|Zhi-Bo Liu|[2612.18471v1](https://arxiv.org/pdf/2612.18471v1)|
+|2026-12-11|2026-12-11|An Epistemic First-Order Modal Logic for Actual Causality|Daxin Liu|[2612.18425v1](https://arxiv.org/pdf/2612.18425v1)|
+|2026-12-11|2026-12-11|Illusion of Progress: How a Single Bit of Feedback Can Overfit a Fixed Benchmark|Mateusz Gniewkowski|[2612.18423v1](https://arxiv.org/pdf/2612.18423v1)|
+|2026-12-11|2026-12-11|How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?|Haifeng Sun|[2612.18401v1](https://arxiv.org/pdf/2612.18401v1)|
+|2026-12-11|2026-12-11|QiMeng-KernelAgent: Closing the Feedback-Action Loop for High-Performance Kernel Generation|Wenyi Li|[2612.18369v1](https://arxiv.org/pdf/2612.18369v1)|
+|2026-12-11|2026-12-11|Constrained Online Feature Refreshing for Distributed Inference with Stale Inputs|Min-Su Kim|[2612.18345v1](https://arxiv.org/pdf/2612.18345v1)|
 ## Update on 2026-12-12
 
 ### World Model
