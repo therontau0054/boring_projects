@@ -368,6 +368,48 @@ TODO:
 
 
 
+
+## Update on 2026-12-16
+
+### World Model
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-15|2026-12-15|ReSight: Agentic Tracking for Referring Video Object Segmentation|Ardalan Aryashad|[2612.25148v1](https://arxiv.org/pdf/2612.25148v1)|
+|2026-12-15|2026-12-15|PokeBot: Physics-Ready Digital Twins from a Phone and a Poke|Yuze Cai|[2612.25144v1](https://arxiv.org/pdf/2612.25144v1)|
+|2026-12-15|2026-12-15|Tour the World Using Internet Photos|Laith Tahboub|[2612.25140v1](https://arxiv.org/pdf/2612.25140v1)|
+|2026-12-15|2026-12-15|Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions|Benjamin Huth|[2612.25133v1](https://arxiv.org/pdf/2612.25133v1)|
+|2026-12-15|2026-12-15|Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry|Haochen Luo Qi Liu|[2612.25128v1](https://arxiv.org/pdf/2612.25128v1)|
+|2026-12-15|2026-12-15|RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents|Weiye Hu|[2612.25122v1](https://arxiv.org/pdf/2612.25122v1)|
+
+### Generation
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-15|2026-12-15|BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget|Walter Simoncini|[2612.25139v1](https://arxiv.org/pdf/2612.25139v1)|
+|2026-12-15|2026-12-15|NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks|Borun Shi|[2612.25112v1](https://arxiv.org/pdf/2612.25112v1)|
+|2026-12-15|2026-12-15|CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context|Xuan Zhong Feng|[2612.25099v1](https://arxiv.org/pdf/2612.25099v1)|
+|2026-12-15|2026-12-15|Computing, or Even Approximating, Planning Width Is Hard, Really|Andrzej Kaczmarczyk|[2612.25088v1](https://arxiv.org/pdf/2612.25088v1)|
+|2026-12-15|2026-12-15|Measuring AI Abilities to Conceal and Detect Off Task Actions|Neev Parikh|[2612.25063v1](https://arxiv.org/pdf/2612.25063v1)|
+|2026-12-15|2026-12-15|Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs|Luisa Porzio|[2612.25052v1](https://arxiv.org/pdf/2612.25052v1)|
+
+### VLA
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-15|2026-12-15|Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention|Guiyi Wu|[2612.24820v1](https://arxiv.org/pdf/2612.24820v1)|
+|2026-12-15|2026-12-15|Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems|Wanfang Yang|[2612.24283v1](https://arxiv.org/pdf/2612.24283v1)|
+|2026-12-15|2026-12-15|Internalizing Sensorimotor Foresight Without Goal Images: Brain-Inspired Goal-Free Predictive JEPA Approaches Calibrated Visual Subgoal Ceilings|Tim Yu|[2612.24257v1](https://arxiv.org/pdf/2612.24257v1)|
+|2026-12-15|2026-12-15|Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control|Yongxin Zhang|[2612.23741v1](https://arxiv.org/pdf/2612.23741v1)|
+|2026-12-14|2026-12-14|AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots|Wenrui Bao|[2612.22959v1](https://arxiv.org/pdf/2612.22959v1)|
+|2026-12-14|2026-12-14|Can an Optimizer Agent Replace a Learning-Rate Sweep? A Diagnostic Study of Agent-in-the-Loop Optimization for VLA Post-Training|Zirui Li|[2612.22083v1](https://arxiv.org/pdf/2612.22083v1)|
+
+### Agent
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-15|2026-12-15|AnchorOpt: Structured Runtime Optimization in Agent Harnesses|Wei Sun|[2612.25069v1](https://arxiv.org/pdf/2612.25069v1)|
+|2026-12-15|2026-12-15|Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory|Andrew Ryan|[2612.25039v1](https://arxiv.org/pdf/2612.25039v1)|
+|2026-12-15|2026-12-15|Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation|Shovan Roy|[2612.25038v1](https://arxiv.org/pdf/2612.25038v1)|
+|2026-12-15|2026-12-15|Weight-Space In-Context Reinforcement Learning|Dan Qiao|[2612.24990v1](https://arxiv.org/pdf/2612.24990v1)|
+|2026-12-15|2026-12-15|BoRSI: Brain-Oriented Recursive Self-Improvement for Agents|Yanjing Yang|[2612.24958v1](https://arxiv.org/pdf/2612.24958v1)|
+|2026-12-15|2026-12-15|Generic Identification of Finite Luce Mixtures from Menu Variation|Elchin Suleymanov|[2612.24954v1](https://arxiv.org/pdf/2612.24954v1)|
 ## Update on 2026-12-14
 
 ### World Model
