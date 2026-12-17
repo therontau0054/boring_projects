@@ -369,6 +369,48 @@ TODO:
 
 
 
+
+## Update on 2026-12-17
+
+### World Model
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-16|2026-12-16|Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis|Shilong Zhang|[2612.27231v1](https://arxiv.org/pdf/2612.27231v1)|
+|2026-12-16|2026-12-16|Cardea: Learning How Much Robot Policies Should Rely on Imagination|Xiuyu Yang|[2612.27229v1](https://arxiv.org/pdf/2612.27229v1)|
+|2026-12-16|2026-12-16|Sampling a Language Model by Perturbing Its Weights|Akshat Gupta|[2612.27227v1](https://arxiv.org/pdf/2612.27227v1)|
+|2026-12-16|2026-12-16|MOSAIC: Benchmarking Late-Bound Robotic Manipulation|Tingyi Yang|[2612.27226v1](https://arxiv.org/pdf/2612.27226v1)|
+|2026-12-16|2026-12-16|NanoRelive: Interactive Video Replay in Real Time|Yue Chen|[2612.27224v1](https://arxiv.org/pdf/2612.27224v1)|
+|2026-12-16|2026-12-16|DeFormer: Latent-Based Music Source Separation Beyond Four Stems|Or Tal|[2612.27220v1](https://arxiv.org/pdf/2612.27220v1)|
+
+### Generation
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-16|2026-12-16|Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation|Chao Liu|[2612.27215v1](https://arxiv.org/pdf/2612.27215v1)|
+|2026-12-16|2026-12-16|Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity|Tom Hickling|[2612.27198v1](https://arxiv.org/pdf/2612.27198v1)|
+|2026-12-16|2026-12-16|Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning|Xinkun Wang|[2612.27115v1](https://arxiv.org/pdf/2612.27115v1)|
+|2026-12-16|2026-12-16|NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex|Gabriel D{í}az Ramos|[2612.27110v1](https://arxiv.org/pdf/2612.27110v1)|
+|2026-12-16|2026-12-16|CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents|Giovanni Dettori|[2612.27096v1](https://arxiv.org/pdf/2612.27096v1)|
+|2026-12-16|2026-12-16|Exploring Natural Language Interfaces for Storage Systems|Yanzhao Wu|[2612.27088v1](https://arxiv.org/pdf/2612.27088v1)|
+
+### VLA
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-16|2026-12-16|SeamPrune: One Visual-Token Pruner for Any Driving VLA|Jiayan Deng|[2612.25979v1](https://arxiv.org/pdf/2612.25979v1)|
+|2026-12-16|2026-12-16|LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving|Jinhyung Kim|[2612.25945v1](https://arxiv.org/pdf/2612.25945v1)|
+|2026-12-16|2026-12-16|Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos|Feng Jiang|[2612.25745v1](https://arxiv.org/pdf/2612.25745v1)|
+|2026-12-16|2026-12-16|ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation|Litao Liu|[2612.25728v1](https://arxiv.org/pdf/2612.25728v1)|
+|2026-12-14|2026-12-14|Turning Actions Against Policies: Adversarial 3D Objects for Vision-Language-Action Models|Wenxuan Wang|[2612.21649v1](https://arxiv.org/pdf/2612.21649v1)|
+|2026-12-14|2026-12-14|Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains|Yunpeng Wang|[2612.21441v1](https://arxiv.org/pdf/2612.21441v1)|
+
+### Agent
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-16|2026-12-16|Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development|Mantas Mazeika|[2612.27214v1](https://arxiv.org/pdf/2612.27214v1)|
+|2026-12-16|2026-12-16|Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design|Ruirong Huang|[2612.27211v1](https://arxiv.org/pdf/2612.27211v1)|
+|2026-12-16|2026-12-16|Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability|Mauricio Gonzalez-Soto|[2612.27143v1](https://arxiv.org/pdf/2612.27143v1)|
+|2026-12-16|2026-12-16|BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI|Qizhen Lan|[2612.27086v1](https://arxiv.org/pdf/2612.27086v1)|
+|2026-12-16|2026-12-16|From Actions to Agents: Constructing canonical percept-action loops from causal models|Joséphine Pazem|[2612.27078v1](https://arxiv.org/pdf/2612.27078v1)|
+|2026-12-16|2026-12-16|Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning|Shihao Xu|[2612.27068v1](https://arxiv.org/pdf/2612.27068v1)|
 ## Update on 2026-12-16
 
 ### World Model
