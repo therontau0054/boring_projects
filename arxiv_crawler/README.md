@@ -370,6 +370,48 @@ TODO:
 
 
 
+
+## Update on 2026-12-19
+
+### World Model
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-17|2026-12-17|AMoMo: The Future as a Query for World Motion Models|Xiaoqian Liang|[2612.29449v1](https://arxiv.org/pdf/2612.29449v1)|
+|2026-12-17|2026-12-17|Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring|Umair Nawaz|[2612.29444v1](https://arxiv.org/pdf/2612.29444v1)|
+|2026-12-17|2026-12-17|Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images|Jameel Hassan|[2612.29443v1](https://arxiv.org/pdf/2612.29443v1)|
+|2026-12-17|2026-12-17|DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language|Xin Zhou|[2612.29442v1](https://arxiv.org/pdf/2612.29442v1)|
+|2026-12-17|2026-12-17|MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning|Yiwei Lyu|[2612.29441v1](https://arxiv.org/pdf/2612.29441v1)|
+|2026-12-17|2026-12-17|Joint Discrete Diffusion|Andreas Bjerregaard|[2612.29437v1](https://arxiv.org/pdf/2612.29437v1)|
+
+### Generation
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-17|2026-12-17|Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes|Zehao Chen|[2612.29435v1](https://arxiv.org/pdf/2612.29435v1)|
+|2026-12-17|2026-12-17|DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models|Jungwon Choi|[2612.29415v1](https://arxiv.org/pdf/2612.29415v1)|
+|2026-12-17|2026-12-17|What Your Policy Cannot See: Robot Data Curation via Observability Estimation|Tian Gao|[2612.29411v1](https://arxiv.org/pdf/2612.29411v1)|
+|2026-12-17|2026-12-17|Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation|Arnav Mantro|[2612.29410v1](https://arxiv.org/pdf/2612.29410v1)|
+|2026-12-17|2026-12-17|Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion|Benito van der Zander|[2612.29405v1](https://arxiv.org/pdf/2612.29405v1)|
+|2026-12-17|2026-12-17|CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness|Soroosh Tayebi Arasteh|[2612.29399v1](https://arxiv.org/pdf/2612.29399v1)|
+
+### VLA
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-17|2026-12-17|SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation|Hao Chen|[2612.29342v1](https://arxiv.org/pdf/2612.29342v1)|
+|2026-12-17|2026-12-17|Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving|Yuxiao Chen|[2612.29249v1](https://arxiv.org/pdf/2612.29249v1)|
+|2026-12-17|2026-12-17|DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising|Yuanhao Guo|[2612.29037v1](https://arxiv.org/pdf/2612.29037v1)|
+|2026-12-17|2026-12-17|Native-RUA: Learning to Use Robots Beyond Action Policies|Zidong Wang|[2612.28879v1](https://arxiv.org/pdf/2612.28879v1)|
+|2026-12-17|2026-12-17|SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation|Nilay Kushawaha|[2612.28667v1](https://arxiv.org/pdf/2612.28667v1)|
+|2026-12-17|2026-12-17|Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference|Whoi Ree Ha|[2612.28082v1](https://arxiv.org/pdf/2612.28082v1)|
+
+### Agent
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-17|2026-12-17|FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation|Qingle Liu|[2612.29424v1](https://arxiv.org/pdf/2612.29424v1)|
+|2026-12-17|2026-12-17|Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt|Matthew Gombolay|[2612.29398v1](https://arxiv.org/pdf/2612.29398v1)|
+|2026-12-17|2026-12-17|Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility|Sebastian Benthall|[2612.29395v1](https://arxiv.org/pdf/2612.29395v1)|
+|2026-12-17|2026-12-17|Benchmarking Embodied Fluid Intelligence|Boyang Deng|[2612.29393v1](https://arxiv.org/pdf/2612.29393v1)|
+|2026-12-17|2026-12-17|Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving|Akshat Valse|[2612.29390v1](https://arxiv.org/pdf/2612.29390v1)|
+|2026-12-17|2026-12-17|Self-Induced Livelock in LLM Agent Harnesses|Xin Xu|[2612.29384v1](https://arxiv.org/pdf/2612.29384v1)|
 ## Update on 2026-12-17
 
 ### World Model
