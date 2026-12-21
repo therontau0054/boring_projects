@@ -371,6 +371,48 @@ TODO:
 
 
 
+
+## Update on 2026-12-21
+
+### World Model
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-18|2026-12-18|Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges|Shengqiong Wu|[2612.31362v1](https://arxiv.org/pdf/2612.31362v1)|
+|2026-12-18|2026-12-18|CaRP: Confidence and Reliability in Parsing|Morgan Fung|[2612.31361v1](https://arxiv.org/pdf/2612.31361v1)|
+|2026-12-18|2026-12-18|WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion|Kiet A. Nguyen|[2612.31360v1](https://arxiv.org/pdf/2612.31360v1)|
+|2026-12-18|2026-12-18|Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts|Jason Z. Kim|[2612.31348v1](https://arxiv.org/pdf/2612.31348v1)|
+|2026-12-18|2026-12-18|AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning|Rui Li|[2612.31345v1](https://arxiv.org/pdf/2612.31345v1)|
+|2026-12-18|2026-12-18|One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall|Karol Musielinski|[2612.31335v1](https://arxiv.org/pdf/2612.31335v1)|
+
+### Generation
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-18|2026-12-18|FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones|Barbora Barancikova|[2612.31333v1](https://arxiv.org/pdf/2612.31333v1)|
+|2026-12-18|2026-12-18|SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions|Ethan Mendes|[2612.31328v1](https://arxiv.org/pdf/2612.31328v1)|
+|2026-12-18|2026-12-18|Can Misalignment Spiral out of Control in AI Agent Teams?|Maria-Florina Balcan|[2612.31309v1](https://arxiv.org/pdf/2612.31309v1)|
+|2026-12-18|2026-12-18|IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling|Xiaoyi Wen|[2612.31306v1](https://arxiv.org/pdf/2612.31306v1)|
+|2026-12-18|2026-12-18|QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding|Zhi-Kai Chen|[2612.31275v1](https://arxiv.org/pdf/2612.31275v1)|
+|2026-12-18|2026-12-18|LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions|Wesley H. Kwan|[2612.31206v1](https://arxiv.org/pdf/2612.31206v1)|
+
+### VLA
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-18|2026-12-18|Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models|Zhaoyang Shi|[2612.30380v1](https://arxiv.org/pdf/2612.30380v1)|
+|2026-12-18|2026-12-18|CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies|Zhengxian Huang|[2612.30271v1](https://arxiv.org/pdf/2612.30271v1)|
+|2026-12-18|2026-12-18|R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs|Tian Zhang|[2612.30211v1](https://arxiv.org/pdf/2612.30211v1)|
+|2026-12-18|2026-12-18|One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning|Lang Qin|[2612.30083v1](https://arxiv.org/pdf/2612.30083v1)|
+|2026-12-18|2026-12-18|RoLT: Robot Learning with Text|Zhipeng Cai|[2612.30082v1](https://arxiv.org/pdf/2612.30082v1)|
+|2026-12-18|2026-12-18|EventVLA: Where Actions Meet the World|Dian Zhou|[2612.29910v1](https://arxiv.org/pdf/2612.29910v1)|
+
+### Agent
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-18|2026-12-18|Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?|Haizhou Shi|[2612.31265v1](https://arxiv.org/pdf/2612.31265v1)|
+|2026-12-18|2026-12-18|PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?|Shangxu Ren|[2612.31262v1](https://arxiv.org/pdf/2612.31262v1)|
+|2026-12-18|2026-12-18|Learned wait predictions at battery swap stations: online updating helps riders while nightly retraining harms them|Toan Thang Nguyen|[2612.31238v1](https://arxiv.org/pdf/2612.31238v1)|
+|2026-12-18|2026-12-18|Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers|Ruihua Luo|[2612.31191v1](https://arxiv.org/pdf/2612.31191v1)|
+|2026-12-18|2026-12-18|Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment|Dingyang Lin|[2612.31173v1](https://arxiv.org/pdf/2612.31173v1)|
+|2026-12-18|2026-12-18|Decision Certificates Without a Shared Snapshot: Budgeted Evidence Planning for Tool-Using Agents|K. Bhargavi|[2612.31172v1](https://arxiv.org/pdf/2612.31172v1)|
 ## Update on 2026-12-19
 
 ### World Model
