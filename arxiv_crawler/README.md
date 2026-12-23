@@ -372,6 +372,48 @@ TODO:
 
 
 
+
+## Update on 2026-12-23
+
+### World Model
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-22|2026-12-22|EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations|Kyungwon Cho|[2612.37754v1](https://arxiv.org/pdf/2612.37754v1)|
+|2026-12-22|2026-12-22|CoWTracker2: Motion-Aware Sparse Point Tracking by Warping|Zihang Lai|[2612.37752v1](https://arxiv.org/pdf/2612.37752v1)|
+|2026-12-22|2026-12-22|Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE|Chongjun Tu|[2612.37744v1](https://arxiv.org/pdf/2612.37744v1)|
+|2026-12-22|2026-12-22|Ordered Action Transport for Generative Robot Policies|Guanting Ye|[2612.37738v1](https://arxiv.org/pdf/2612.37738v1)|
+|2026-12-22|2026-12-22|Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies|Adnan Faisal|[2612.37735v1](https://arxiv.org/pdf/2612.37735v1)|
+|2026-12-22|2026-12-22|FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation|Zhiyang Chen|[2612.37731v1](https://arxiv.org/pdf/2612.37731v1)|
+
+### Generation
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-22|2026-12-22|PurpAgent: Integrating Security Reasoning into Coding Agents|Yifeng Ding|[2612.37651v1](https://arxiv.org/pdf/2612.37651v1)|
+|2026-12-22|2026-12-22|ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding|Ramy E. Ali|[2612.37644v1](https://arxiv.org/pdf/2612.37644v1)|
+|2026-12-22|2026-12-22|Unified Adversarial Discovery of Discrete and Continuous Symmetries|Nikhil Khatri|[2612.37641v1](https://arxiv.org/pdf/2612.37641v1)|
+|2026-12-22|2026-12-22|Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs|Ryan Faulkner|[2612.37618v1](https://arxiv.org/pdf/2612.37618v1)|
+|2026-12-22|2026-12-22|DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?|Yuanyi Wang|[2612.37611v1](https://arxiv.org/pdf/2612.37611v1)|
+|2026-12-22|2026-12-22|AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference|Hung-Chun Lin|[2612.37607v1](https://arxiv.org/pdf/2612.37607v1)|
+
+### VLA
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-22|2026-12-22|Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent|Geyi Fan|[2612.37610v1](https://arxiv.org/pdf/2612.37610v1)|
+|2026-12-22|2026-12-22|InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification|Wei Yao|[2612.37219v1](https://arxiv.org/pdf/2612.37219v1)|
+|2026-12-22|2026-12-22|HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models|Xian Wu|[2612.36753v1](https://arxiv.org/pdf/2612.36753v1)|
+|2026-12-22|2026-12-22|PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations|Anda He|[2612.36440v1](https://arxiv.org/pdf/2612.36440v1)|
+|2026-12-22|2026-12-22|Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs| TRI Raiden Team|[2612.36361v1](https://arxiv.org/pdf/2612.36361v1)|
+|2026-12-22|2026-12-22|PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models|Aleksandar Krnjaic|[2612.36206v1](https://arxiv.org/pdf/2612.36206v1)|
+
+### Agent
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-22|2026-12-22|Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions|Mona Schirmer|[2612.37726v1](https://arxiv.org/pdf/2612.37726v1)|
+|2026-12-22|2026-12-22|Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information|Chunyan Mu|[2612.37674v1](https://arxiv.org/pdf/2612.37674v1)|
+|2026-12-22|2026-12-22|About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents|Dimitri Staufer|[2612.37647v1](https://arxiv.org/pdf/2612.37647v1)|
+|2026-12-22|2026-12-22|AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation|Wangyu Feng|[2612.37602v1](https://arxiv.org/pdf/2612.37602v1)|
+|2026-12-22|2026-12-22|Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning|Shengda Fan|[2612.37570v1](https://arxiv.org/pdf/2612.37570v1)|
+|2026-12-22|2026-12-22|Possible or Permitted? How Stated Rules Shape What Language Models Count as Possible|Xinjie Zhao|[2612.37566v1](https://arxiv.org/pdf/2612.37566v1)|
 ## Update on 2026-12-21
 
 ### World Model
