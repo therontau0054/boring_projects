@@ -373,6 +373,48 @@ TODO:
 
 
 
+
+## Update on 2026-12-25
+
+### World Model
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-24|2026-12-24|Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions|Shengqiong Wu|[2612.41457v1](https://arxiv.org/pdf/2612.41457v1)|
+|2026-12-24|2026-12-24|WorldShop: Training-Free Scene Editing for Interactive World Models|Kiymet Akdemir|[2612.41455v1](https://arxiv.org/pdf/2612.41455v1)|
+|2026-12-24|2026-12-24|WAM Beats VLA on Most Tasks in a Controlled Comparison|Ying Wu|[2612.41454v1](https://arxiv.org/pdf/2612.41454v1)|
+|2026-12-24|2026-12-24|Motion World Models for Robot Control|Xiang Li|[2612.41448v1](https://arxiv.org/pdf/2612.41448v1)|
+|2026-12-24|2026-12-24|Strongly Language-Centric Causal World Models|Shengqu Cai|[2612.41447v1](https://arxiv.org/pdf/2612.41447v1)|
+|2026-12-24|2026-12-24|Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots|Jonguk Cheon|[2612.41439v1](https://arxiv.org/pdf/2612.41439v1)|
+
+### Generation
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-24|2026-12-24|RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents|Zhexuan Xu|[2612.41437v1](https://arxiv.org/pdf/2612.41437v1)|
+|2026-12-24|2026-12-24|Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning|Abdelrahman Elsayed|[2612.41432v1](https://arxiv.org/pdf/2612.41432v1)|
+|2026-12-24|2026-12-24|MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution|Shabnam Hassani|[2612.41428v1](https://arxiv.org/pdf/2612.41428v1)|
+|2026-12-24|2026-12-24|At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases|Mika Littor|[2612.41423v1](https://arxiv.org/pdf/2612.41423v1)|
+|2026-12-24|2026-12-24|Improved Analysis of Stein Variational Gradient Descent|Zijian Liu|[2612.41400v1](https://arxiv.org/pdf/2612.41400v1)|
+|2026-12-24|2026-12-24|Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses|Muchan Deng|[2612.41397v1](https://arxiv.org/pdf/2612.41397v1)|
+
+### VLA
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-24|2026-12-24|Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections|Jiho Choi|[2612.41273v1](https://arxiv.org/pdf/2612.41273v1)|
+|2026-12-24|2026-12-24|WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models|Hankyeol Kim|[2612.41035v1](https://arxiv.org/pdf/2612.41035v1)|
+|2026-12-23|2026-12-23|What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing|Xinyuan Liu|[2612.39999v1](https://arxiv.org/pdf/2612.39999v1)|
+|2026-12-22|2026-12-22|Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting|Donghwan Kim|[2612.36153v1](https://arxiv.org/pdf/2612.36153v1)|
+|2026-12-21|2026-12-21|Where Low-Bit VLA Policies Fail: Layer Isolation and Conditional Recovery on LIBERO-Spatial|Khagendra Khatri|[2612.35884v1](https://arxiv.org/pdf/2612.35884v1)|
+|2026-12-21|2026-12-21|Observing and Steering Affordance in VLA Hidden States for Spatial Robustness|Shen Lyu|[2612.35018v1](https://arxiv.org/pdf/2612.35018v1)|
+
+### Agent
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-24|2026-12-24|Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure|Guanlin Mo|[2612.41435v1](https://arxiv.org/pdf/2612.41435v1)|
+|2026-12-24|2026-12-24|Finite Groups have no Nontrivial Periodic Automorphism Towers|Hazel Mak|[2612.41408v1](https://arxiv.org/pdf/2612.41408v1)|
+|2026-12-24|2026-12-24|Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss|Mehmet Iscan|[2612.41406v1](https://arxiv.org/pdf/2612.41406v1)|
+|2026-12-24|2026-12-24|RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents|Yingxin Li|[2612.41368v1](https://arxiv.org/pdf/2612.41368v1)|
+|2026-12-24|2026-12-24|NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale|Xinyuan Xie|[2612.41334v1](https://arxiv.org/pdf/2612.41334v1)|
+|2026-12-24|2026-12-24|CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows|Yuchi Wang|[2612.41332v1](https://arxiv.org/pdf/2612.41332v1)|
 ## Update on 2026-12-23
 
 ### World Model
