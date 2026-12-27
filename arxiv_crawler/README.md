@@ -374,6 +374,48 @@ TODO:
 
 
 
+
+## Update on 2026-12-27
+
+### World Model
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-24|2026-12-24|Learning to Trade Efficiently with Financial World Models|Humzah Merchant|[2612.41421v1](https://arxiv.org/pdf/2612.41421v1)|
+|2026-12-24|2026-12-24|Possibilities and Actuality|Yifeng Ding|[2612.41398v1](https://arxiv.org/pdf/2612.41398v1)|
+|2026-12-24|2026-12-24|DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support|Tyler Morris|[2612.41344v1](https://arxiv.org/pdf/2612.41344v1)|
+|2026-12-24|2026-12-24|CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps|Mingzhi Zhang|[2612.41338v1](https://arxiv.org/pdf/2612.41338v1)|
+|2026-12-24|2026-12-24|Identification of Astrophysical Tau Neutrinos and Neutrino Flavor Measurement with 13 Years of IceCube Cascade Data|Zheyang Chen|[2612.41336v1](https://arxiv.org/pdf/2612.41336v1)|
+|2026-12-24|2026-12-24|GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents|Yuanshuai Li|[2612.41331v1](https://arxiv.org/pdf/2612.41331v1)|
+
+### Generation
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-24|2026-12-24|Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning|Jiaqi Wen|[2612.41298v1](https://arxiv.org/pdf/2612.41298v1)|
+|2026-12-24|2026-12-24|A Polynomial-Time Proportional and Committee-Monotone Rule for Ranked Ballots with Ties and General Constraints|Stanisław Kaźmierowski|[2612.41297v1](https://arxiv.org/pdf/2612.41297v1)|
+|2026-12-24|2026-12-24|Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents|Suyang Xi|[2612.41292v1](https://arxiv.org/pdf/2612.41292v1)|
+|2026-12-24|2026-12-24|HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models|Xuerui Qiu|[2612.41283v1](https://arxiv.org/pdf/2612.41283v1)|
+|2026-12-24|2026-12-24|RL4BEM: a Reinforcement Learning Framework for Building Energy Management|Tiziano Tezze|[2612.41278v1](https://arxiv.org/pdf/2612.41278v1)|
+|2026-12-24|2026-12-24|Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs|Guilong Li|[2612.41272v1](https://arxiv.org/pdf/2612.41272v1)|
+
+### VLA
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-21|2026-12-21|LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents|Yixiang Zhu|[2612.34811v1](https://arxiv.org/pdf/2612.34811v1)|
+|2026-12-21|2026-12-23|StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models|Wenhao Li|[2612.34336v2](https://arxiv.org/pdf/2612.34336v2)|
+|2026-12-21|2026-12-21|Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence|Haoxiang Ren|[2612.34257v1](https://arxiv.org/pdf/2612.34257v1)|
+|2026-12-21|2026-12-21|Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL|Niclas Dern|[2612.33811v1](https://arxiv.org/pdf/2612.33811v1)|
+|2026-12-19|2026-12-19|Counterfactual Recoverability of Frozen Vision-Language-Action Policies under Delayed Language Instructions|Dhruv S. Kushwaha|[2612.32650v1](https://arxiv.org/pdf/2612.32650v1)|
+|2026-12-19|2026-12-19|Instruction Following or Behavior Selection? An Empirical Study of $π_{0.5}$ on LIBERO|Mohammed Elseiagy|[2612.32277v1](https://arxiv.org/pdf/2612.32277v1)|
+
+### Agent
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-24|2026-12-24|When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State|Muralidhar Kurni|[2612.41317v1](https://arxiv.org/pdf/2612.41317v1)|
+|2026-12-24|2026-12-24|Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers|Hossein Sholehrasa|[2612.41316v1](https://arxiv.org/pdf/2612.41316v1)|
+|2026-12-24|2026-12-24|MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions|Kefei Yan|[2612.41301v1](https://arxiv.org/pdf/2612.41301v1)|
+|2026-12-24|2026-12-24|3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements|Yuanhang Xiao|[2612.41291v1](https://arxiv.org/pdf/2612.41291v1)|
+|2026-12-24|2026-12-24|Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It|Aymen Fakhreddine|[2612.41276v1](https://arxiv.org/pdf/2612.41276v1)|
+|2026-12-24|2026-12-24|Improving Plasticity in Continual Reinforcement Learning via Orthogonal Equivalence Transformation|Guodong Zheng|[2612.41191v1](https://arxiv.org/pdf/2612.41191v1)|
 ## Update on 2026-12-25
 
 ### World Model
