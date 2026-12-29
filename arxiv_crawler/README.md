@@ -375,6 +375,48 @@ TODO:
 
 
 
+
+## Update on 2026-12-29
+
+### World Model
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-28|2026-12-28|Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation|Shangzhe Di|[2612.45392v1](https://arxiv.org/pdf/2612.45392v1)|
+|2026-12-28|2026-12-28|Reelvolve: Recursively Self-Evolving Code-Video Agents|Merrick Lei|[2612.45391v1](https://arxiv.org/pdf/2612.45391v1)|
+|2026-12-28|2026-12-28|Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation|Yu-Yang Sheng|[2612.45387v1](https://arxiv.org/pdf/2612.45387v1)|
+|2026-12-28|2026-12-28|LexA: Scaling Language Model Adaptation Beyond GPU Memory|Woomin Song|[2612.45385v1](https://arxiv.org/pdf/2612.45385v1)|
+|2026-12-28|2026-12-28|PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents|Chongyu Fan|[2612.45377v1](https://arxiv.org/pdf/2612.45377v1)|
+|2026-12-28|2026-12-28|RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded|Ely Sheikh|[2612.45376v1](https://arxiv.org/pdf/2612.45376v1)|
+
+### Generation
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-28|2026-12-28|Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space|Winfried Ripken|[2612.45361v1](https://arxiv.org/pdf/2612.45361v1)|
+|2026-12-28|2026-12-28|DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding|Jiakun Fan|[2612.45354v1](https://arxiv.org/pdf/2612.45354v1)|
+|2026-12-28|2026-12-28|AcceleGrad#: Adaptive Geometry-Aware Acceleration|Hanka Goralija|[2612.45328v1](https://arxiv.org/pdf/2612.45328v1)|
+|2026-12-28|2026-12-28|Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models|Aniruddha Chattopadhyay|[2612.45303v1](https://arxiv.org/pdf/2612.45303v1)|
+|2026-12-28|2026-12-28|FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines|Yifei Wu|[2612.45300v1](https://arxiv.org/pdf/2612.45300v1)|
+|2026-12-28|2026-12-28|LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming|Azizjon Kobilov|[2612.45266v1](https://arxiv.org/pdf/2612.45266v1)|
+
+### VLA
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-28|2026-12-28|GameLoop: Recurrent Decision Model for Real-Time Visual Game Control|Jiacheng Sui|[2612.44595v1](https://arxiv.org/pdf/2612.44595v1)|
+|2026-12-28|2026-12-28|XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation|Guodong Zhang|[2612.44350v1](https://arxiv.org/pdf/2612.44350v1)|
+|2026-12-27|2026-12-27|PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps|Dongyoon Hwang|[2612.43639v1](https://arxiv.org/pdf/2612.43639v1)|
+|2026-12-27|2026-12-27|From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI|Zeyu Guo|[2612.43411v1](https://arxiv.org/pdf/2612.43411v1)|
+|2026-12-27|2026-12-27|Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games|Benedikt Schink|[2612.43281v1](https://arxiv.org/pdf/2612.43281v1)|
+|2026-12-26|2026-12-26|MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents|Hengyu Shi|[2612.43021v1](https://arxiv.org/pdf/2612.43021v1)|
+
+### Agent
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-28|2026-12-28|Constant Share: Compute-Optimal Recursive Self-Improvement|Erfan Darzi|[2612.45343v1](https://arxiv.org/pdf/2612.45343v1)|
+|2026-12-28|2026-12-28|Nearly Minimax Optimal Reinforcement Learning for Two-Player Zero-Sum Linear Markov Games|Xuheng Li|[2612.45316v1](https://arxiv.org/pdf/2612.45316v1)|
+|2026-12-28|2026-12-28|Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions|Sabrine Ennaji|[2612.45306v1](https://arxiv.org/pdf/2612.45306v1)|
+|2026-12-28|2026-12-28|The Cost of Autonomy for AI Agents with Hidden Errors|Kavya Saluja|[2612.45280v1](https://arxiv.org/pdf/2612.45280v1)|
+|2026-12-28|2026-12-28|Decorum: Rule Evolution in Multi-Agent Forums|Anthony Baez|[2612.45269v1](https://arxiv.org/pdf/2612.45269v1)|
+|2026-12-28|2026-12-28|EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences|Xinping Lei|[2612.45258v1](https://arxiv.org/pdf/2612.45258v1)|
 ## Update on 2026-12-27
 
 ### World Model
