@@ -376,6 +376,48 @@ TODO:
 
 
 
+
+## Update on 2026-12-31
+
+### World Model
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-30|2026-12-30|Threat Protection Configuration for AI-Assisted Programming|Chao Zhang|[2612.49152v1](https://arxiv.org/pdf/2612.49152v1)|
+|2026-12-30|2026-12-30|Weight-Space 3D Object Localization on Real-World NeRFs|Azeez Abdikarim|[2612.49149v1](https://arxiv.org/pdf/2612.49149v1)|
+|2026-12-30|2026-12-30|Steering and certified editing with nearest prototypes|Akshay Balsubramani|[2612.49148v1](https://arxiv.org/pdf/2612.49148v1)|
+|2026-12-30|2026-12-30|Loocas: a skillful small looped neural network for global weather forecasting|Zhanxiang Hua|[2612.49145v1](https://arxiv.org/pdf/2612.49145v1)|
+|2026-12-30|2026-12-30|Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks|Jhojan Asdrubal Orozco Mompotes|[2612.49141v1](https://arxiv.org/pdf/2612.49141v1)|
+|2026-12-30|2026-12-30|Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation|Liwei Zhu|[2612.49133v1](https://arxiv.org/pdf/2612.49133v1)|
+
+### Generation
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-30|2026-12-30|AnthroVLA: Towards Human-Like Whole-Body Intelligence|Xuchuan Chen|[2612.49157v1](https://arxiv.org/pdf/2612.49157v1)|
+|2026-12-30|2026-12-30|In-context calibration enables universal motor decoding across individuals, tasks and species|Mu Nan|[2612.49156v1](https://arxiv.org/pdf/2612.49156v1)|
+|2026-12-30|2026-12-30|FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs|Renwei Deng|[2612.49125v1](https://arxiv.org/pdf/2612.49125v1)|
+|2026-12-30|2026-12-30|An Optimal Memory Lower Bound for Learning Parity with Noise|Alexander A. Sherstov|[2612.49123v1](https://arxiv.org/pdf/2612.49123v1)|
+|2026-12-30|2026-12-30|GraphSim: A Library for GNN-based Rigid-Body Physics Prediction|Zongyao Yi|[2612.49119v1](https://arxiv.org/pdf/2612.49119v1)|
+|2026-12-30|2026-12-30|Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion|Benito van der Zander|[2612.49087v1](https://arxiv.org/pdf/2612.49087v1)|
+
+### VLA
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-30|2026-12-30|Adversarially Robust Failure Monitoring for Vision--Language--Action Policies|Amirmohammad Farzaneh|[2612.48217v1](https://arxiv.org/pdf/2612.48217v1)|
+|2026-12-30|2026-12-30|BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces|Weidong Wang|[2612.47872v1](https://arxiv.org/pdf/2612.47872v1)|
+|2026-12-30|2026-12-30|Robustness Margins for Local Visual Perturbations in Vision-Language-Action Policies with Flow Matching|Matthew H. Taylor|[2612.47505v1](https://arxiv.org/pdf/2612.47505v1)|
+|2026-12-29|2026-12-29|What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation|Shaokai Wu|[2612.47340v1](https://arxiv.org/pdf/2612.47340v1)|
+|2026-12-29|2026-12-29|When and How to Apply Visual Instructions for Vision-Language-Action Models|Aleksander Wojsz|[2612.46896v1](https://arxiv.org/pdf/2612.46896v1)|
+|2026-12-29|2026-12-29|Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations|Mingxi Jiang|[2612.46774v1](https://arxiv.org/pdf/2612.46774v1)|
+
+### Agent
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-30|2026-12-30|Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs|Weibo Li|[2612.49102v1](https://arxiv.org/pdf/2612.49102v1)|
+|2026-12-30|2026-12-30|Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation|Anikait Singh|[2612.49083v1](https://arxiv.org/pdf/2612.49083v1)|
+|2026-12-30|2026-12-30|Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench|Chuyu Ma|[2612.49047v1](https://arxiv.org/pdf/2612.49047v1)|
+|2026-12-30|2026-12-30|Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions|Zihan Chen|[2612.49042v1](https://arxiv.org/pdf/2612.49042v1)|
+|2026-12-30|2026-12-30|LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier|Weijun Zeng|[2612.48987v1](https://arxiv.org/pdf/2612.48987v1)|
+|2026-12-30|2026-12-30|Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control|Piotr Bednarski|[2612.48956v1](https://arxiv.org/pdf/2612.48956v1)|
 ## Update on 2026-12-29
 
 ### World Model
