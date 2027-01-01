@@ -377,6 +377,48 @@ TODO:
 
 
 
+
+## Update on 2027-01-01
+
+### World Model
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-31|2026-12-31|FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins|Gyeongrak Choe|[2612.51199v1](https://arxiv.org/pdf/2612.51199v1)|
+|2026-12-31|2026-12-31|WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene|Jiahua Dong|[2612.51197v1](https://arxiv.org/pdf/2612.51197v1)|
+|2026-12-31|2026-12-31|DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models|Junyu Zhang|[2612.51192v1](https://arxiv.org/pdf/2612.51192v1)|
+|2026-12-31|2026-12-31|Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior|Samarth Raina|[2612.51184v1](https://arxiv.org/pdf/2612.51184v1)|
+|2026-12-31|2026-12-31|High-dimensional Bayesian Inversion with Black-box Simulators|Dhruv V. Patel|[2612.51164v1](https://arxiv.org/pdf/2612.51164v1)|
+|2026-12-31|2026-12-31|Supervised extrapolation of quantum many-body eigenstates with neural networks|Shouvik Sur|[2612.51148v1](https://arxiv.org/pdf/2612.51148v1)|
+
+### Generation
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-31|2026-12-31|Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning|Oliver Zahn|[2612.51130v1](https://arxiv.org/pdf/2612.51130v1)|
+|2026-12-31|2026-12-31|Modeling Longitudinal Patient States with an EHR World Model|Zikun Wan|[2612.51114v1](https://arxiv.org/pdf/2612.51114v1)|
+|2026-12-31|2026-12-31|Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer|Shivesh Rane|[2612.51096v1](https://arxiv.org/pdf/2612.51096v1)|
+|2026-12-31|2026-12-31|Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts|Haozheng Du|[2612.51092v1](https://arxiv.org/pdf/2612.51092v1)|
+|2026-12-31|2026-12-31|Understanding the Principles and Techniques of Efficient LLM Inference|Zhenyu Wang|[2612.51084v1](https://arxiv.org/pdf/2612.51084v1)|
+|2026-12-31|2026-12-31|Fighting Goodhart's Law: Measuring Generalization Surprise in AI|Lexin Zhou|[2612.51058v1](https://arxiv.org/pdf/2612.51058v1)|
+
+### VLA
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-31|2026-12-31|Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms|Lunjun Zhang|[2612.51061v1](https://arxiv.org/pdf/2612.51061v1)|
+|2026-12-31|2026-12-31|LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees|Yoshihiro Sato|[2612.50728v1](https://arxiv.org/pdf/2612.50728v1)|
+|2026-12-31|2026-12-31|Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes|Marcin Spoczynski|[2612.50598v1](https://arxiv.org/pdf/2612.50598v1)|
+|2026-12-30|2026-12-30|Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control|Zakaria Lemhaouri|[2612.49425v1](https://arxiv.org/pdf/2612.49425v1)|
+|2026-12-29|2026-12-29|When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models|Huawei Ji|[2612.46477v1](https://arxiv.org/pdf/2612.46477v1)|
+|2026-12-29|2026-12-29|BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications|Dahui Gao|[2612.46224v1](https://arxiv.org/pdf/2612.46224v1)|
+
+### Agent
+|Publish Date|Updated Date|Title|Authors|PDF|
+|---|---|---|---|---|
+|2026-12-31|2026-12-31|LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models|Ciem Cornelissen|[2612.51122v1](https://arxiv.org/pdf/2612.51122v1)|
+|2026-12-31|2026-12-31|Peacodec: Automatic Compressor Discovery with AI|Dongyin Hu|[2612.51042v1](https://arxiv.org/pdf/2612.51042v1)|
+|2026-12-31|2026-12-31|When Does Prediction Help Planning? A Survey of World Models for Language Agents|Tusher Bhomik|[2612.51004v1](https://arxiv.org/pdf/2612.51004v1)|
+|2026-12-31|2026-12-31|SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents|Haoran Luo|[2612.51000v1](https://arxiv.org/pdf/2612.51000v1)|
+|2026-12-31|2026-12-31|OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning|Haoran Luo|[2612.50992v1](https://arxiv.org/pdf/2612.50992v1)|
+|2026-12-31|2026-12-31|Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement|Zeyi Chen|[2612.50976v1](https://arxiv.org/pdf/2612.50976v1)|
 ## Update on 2026-12-31
 
 ### World Model
